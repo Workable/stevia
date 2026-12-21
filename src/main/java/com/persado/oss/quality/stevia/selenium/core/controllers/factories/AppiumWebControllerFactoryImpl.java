@@ -45,7 +45,6 @@ import io.appium.java_client.android.AndroidDriver;
 import io.appium.java_client.ios.IOSDriver;
 import org.apache.commons.lang3.StringUtils;
 import org.openqa.selenium.Capabilities;
-import org.openqa.selenium.remote.LocalFileDetector;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.context.ApplicationContext;
@@ -66,7 +65,6 @@ public class AppiumWebControllerFactoryImpl implements WebControllerFactory {
 
         LOG.info("Appium Desired capabilities {}", new Object[]{capabilities});
         driver = getDriverForPlatform(capabilities);
-        driver.setFileDetector(new LocalFileDetector());
 
         appiumController.setDriver(driver);
         return appiumController;
