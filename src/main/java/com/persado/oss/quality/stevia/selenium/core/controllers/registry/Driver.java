@@ -40,7 +40,7 @@ import com.persado.oss.quality.stevia.selenium.core.controllers.factories.WebCon
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.util.Assert;
 
-import javax.annotation.PostConstruct;
+import jakarta.annotation.PostConstruct;
 
 public class Driver<K, V> {
 
